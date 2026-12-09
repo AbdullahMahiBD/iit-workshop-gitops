@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: iit-app
-          image: abdullahmahiofficial/iit-project:1ec0b3f
+          image: abdullahmahiofficial/iit-project:93ac008
           imagePullPolicy: Always
           ports:
             - containerPort: 80
